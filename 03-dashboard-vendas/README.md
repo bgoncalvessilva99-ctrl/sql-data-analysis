@@ -48,6 +48,13 @@ O objetivo é transformar dados em informações estratégicas para acompanhar o
 
 Dashboard desenvolvido em Microsoft Excel a partir dos resultados das consultas realizadas no PostgreSQL.
 
+![Dashboard de Vendas](dashboard.png)
+
+## 📁 Arquivos do projeto
+
+- [Dashboard em Excel](Projeto%201%20Dashboard%20de%20vendas.xlsx)
+- [Consultas SQL](queries.sql)
+
 ## 📚 Aprendizados
 
 - Extração e tratamento de dados com SQL.
