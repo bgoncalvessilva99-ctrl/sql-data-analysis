@@ -50,6 +50,14 @@ O objetivo é identificar características demográficas, socioeconômicas e pre
 
 Dashboard desenvolvido em Microsoft Excel a partir dos resultados das consultas realizadas no PostgreSQL.
 
+![Dashboard de Perfil dos Clientes](dashboard.png)
+
+## 📁 Arquivos do projeto
+
+- [Dashboard em Excel](Projeto%202%20Dashboard%20análise%20de%20perfil%20dos%20clientes.xlsx)
+- [Consultas SQL](queries.sql)
+
+
 ## 📚 Aprendizados
 
 - Segmentação de clientes utilizando SQL.
